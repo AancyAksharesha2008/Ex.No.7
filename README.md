@@ -10,7 +10,7 @@
 * ChatGPT
 * Google Gemini
 * Claude
-* 
+
 # Explanation: 
 
 Prompt-based applications use Large Language Models (LLMs) to understand natural-language instructions and generate useful responses based on user requirements.
